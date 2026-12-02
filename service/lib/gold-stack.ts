@@ -138,7 +138,7 @@ export class GoldStack extends cdk.Stack {
     // ──────────────────────────────────────────────
     const connectFn = new lambdaNodejs.NodejsFunction(this, 'ConnectHandler', {
       functionName: 'gold-connect',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       entry: path.join(handlerDir, 'handlers', 'connect.ts'),
       handler: 'handler',
       role: lambdaRole,
@@ -149,7 +149,7 @@ export class GoldStack extends cdk.Stack {
 
     const disconnectFn = new lambdaNodejs.NodejsFunction(this, 'DisconnectHandler', {
       functionName: 'gold-disconnect',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       entry: path.join(handlerDir, 'handlers', 'disconnect.ts'),
       handler: 'handler',
       role: lambdaRole,
@@ -160,7 +160,7 @@ export class GoldStack extends cdk.Stack {
 
     const messageFn = new lambdaNodejs.NodejsFunction(this, 'MessageHandler', {
       functionName: 'gold-message',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       entry: path.join(handlerDir, 'handlers', 'message.ts'),
       handler: 'handler',
       role: lambdaRole,
@@ -171,7 +171,7 @@ export class GoldStack extends cdk.Stack {
 
     const nextTurnFn = new lambdaNodejs.NodejsFunction(this, 'NextTurnHandler', {
       functionName: 'gold-next-turn',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       entry: path.join(handlerDir, 'handlers', 'nextTurn.ts'),
       handler: 'handler',
       role: lambdaRole,
